@@ -153,7 +153,7 @@ const renderCartItems = () => {
 
     const itemPrice = document.createElement("p");
     itemPrice.classList.add("cart-item-price");
-    itemPrice.textContent = `$ ${item.price}`;
+    itemPrice.textContent = `$ ${parseFloat(item.price).toFixed(2)}`;
     itemInfoDiv.appendChild(itemPrice);
 
     cartItemDiv.appendChild(itemInfoDiv);

@@ -17,7 +17,7 @@
     {
       "id": 3,
       "name": "cake item",
-      "price": "5",
+      "price": "5.8",
       "imgLink": "https://js-beginners.github.io/grocery-cart-project/img/cake-1.jpeg",
       "category": "cakes"
     },
