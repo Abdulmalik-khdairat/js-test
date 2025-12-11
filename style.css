@@ -46,7 +46,7 @@ body {
   width: 100%;
 }
 .nav-links-contanier-visible {
-  max-height: 500px;
+  max-height: 31.25rem;
   align-items: center;
   width: 100%;
   flex-grow: 1;
@@ -55,7 +55,7 @@ body {
 .menu-btn {
   border: none;
   background-color: #fff;
-  width: 50px;
+  width: 3.125rem;
   height: 3.125rem;
   cursor: pointer;
 }
@@ -125,7 +125,7 @@ body {
 /* hero section */
 
 .hero-cont {
-  min-height: calc(100vh - 68px);
+  min-height: calc(100vh - 4.25rem);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -169,8 +169,8 @@ body {
   align-items: center;
 }
 .cart-item-img {
-  width: 50px;
-  height: 50px;
+  width: 3.125rem;
+  height: 3.125rem;
   margin-right: 1rem;
   border-radius: 50%;
 }
@@ -263,7 +263,7 @@ body {
   font-size: 1.5rem;
   text-decoration: none;
   border: #000 solid 3px;
-  padding: 6px 0.75rem;
+  padding: .375rem 0.75rem;
   margin: 0.5rem 0;
   transition: color 0.15s, background-color 0.15s;
 }
@@ -272,7 +272,7 @@ body {
   background-color: #000;
 }
 .explore-link-cont {
-  padding: 6px 0.75rem;
+  padding: .375rem 0.75rem;
   margin: 0.5rem 0;
 }
 
@@ -323,7 +323,7 @@ body {
 .about-img-cont {
   padding-left: 0.9375rem;
   margin: 3rem 2.1875rem;
-  max-width: 450px;
+  max-width: 28.125rem;
   box-sizing: content-box;
 }
 
@@ -498,7 +498,7 @@ body {
   align-items: center;
   width: 100%;
   padding: 1.25rem;
-  font-size: 20px;
+  font-size: 1.25rem;
 }
 
 .store-item-price-contanier {
@@ -555,6 +555,7 @@ body {
   }
   .menu-btn {
     display: none;
+
   }
 
   .store-items-contanier {
@@ -564,12 +565,12 @@ body {
 
 @media screen and (min-width: 1200px) {
   .about-section {
-    max-width : 1140px;
+    max-width : 71.25rem;
     height: 31.25rem;
     box-sizing: content-box;
     align-items: center;
   }
   .about-img {
-    width: 540px;
+    width: 33.75rem;
   }
 }
