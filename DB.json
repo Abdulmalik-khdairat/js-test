@@ -1,0 +1,89 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "sweet item",
+      "price": "5",
+      "imgLink": "https://js-beginners.github.io/grocery-cart-project/img/sweets-1.jpeg",
+      "category": "sweets"
+    },
+    {
+      "id": 2,
+      "name": "cupcake item",
+      "price": "5",
+      "imgLink": "https://js-beginners.github.io/grocery-cart-project/img/cupcake-1.jpeg",
+      "category": "cupcakes"
+    },
+    {
+      "id": 3,
+      "name": "cake item",
+      "price": "5",
+      "imgLink": "https://js-beginners.github.io/grocery-cart-project/img/cake-1.jpeg",
+      "category": "cakes"
+    },
+    {
+      "id": 4,
+      "name": "dougnut item",
+      "price": "5",
+      "imgLink": "https://js-beginners.github.io/grocery-cart-project/img/doughnut-1.jpeg",
+      "category": "doughnuts"
+    },
+    {
+      "id": 5,
+      "name": "sweet item",
+      "price": "10",
+      "imgLink": "https://js-beginners.github.io/grocery-cart-project/img/sweets-2.jpeg",
+      "category": "sweets"
+    },
+    {
+      "id": 6,
+      "name": "cupcake item",
+      "price": "10",
+      "imgLink": "https://js-beginners.github.io/grocery-cart-project/img/cupcake-2.jpeg",
+      "category": "cupcakes"
+    },
+    {
+      "id": 7,
+      "name": "Cake item",
+      "price": "10",
+      "imgLink": "https://js-beginners.github.io/filter-project/img/cake-2.jpeg",
+      "category": "cakes"
+    },
+    {
+      "id": 8,
+      "name": "Dougnut item",
+      "price": "10",
+      "imgLink": "https://js-beginners.github.io/filter-project/img/doughnut-2.jpeg",
+      "category": "doughnuts"
+    },
+    {
+      "id": 9,
+      "name": "Sweet item",
+      "price": "15",
+      "imgLink": "https://js-beginners.github.io/filter-project/img/sweets-3.jpeg",
+      "category": "sweets"
+    },
+    {
+      "id": 10,
+      "name": "Cupcake item",
+      "price": "15",
+      "imgLink": "https://js-beginners.github.io/filter-project/img/cupcake-3.jpeg",
+      "category": "cupcakes"
+    },
+    {
+      "id": 11,
+      "name": "Cake item",
+      "price": "15",
+      "imgLink": "https://js-beginners.github.io/filter-project/img/cake-3.jpeg",
+      "category": "cakes"
+    },
+    {
+      "id": 12,
+      "name": "Dougnut item",
+      "price": "15",
+      "imgLink": "https://js-beginners.github.io/filter-project/img/doughnut-3.jpeg",
+      "category": "doughnuts"
+    }
+  ],
+  "cart": []
+}

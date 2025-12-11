@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="description" content="a cake store website" />
+  </head>
+  <body>
+    <header>
+      <nav class="navs">
+        <div class="logo-menu-contanier">
+          <div class="logo-contanier">
+          <img class="logo-img"
+            src="https://js-beginners.github.io/filter-project/img/logo.svg"
+            alt="logo"
+          />
+        </div>
+        <button  aria-label="Search" id="menu" class="menu-btn" type="button">
+          <i class="fas fa-bars"> </i>
+        </button>
+        </div>
+        <div class="nav-links-contanier ">
+          <ul class="navbar-links">
+            <li><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Store</a></li>
+          </ul>
+          <div class="nav-phone-cart-contanier">
+            <div class="phone-info">
+              <span class="phone-icon-contanier">
+                <i class="fas fa-phone"></i>
+              </span>
+              <p class="phone-num">+123 456 789</p>
+            </div>
+            <div class="cart-btn">
+              <span class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+              </span>
+              <p class="cart-btn-text">
+                <span class="item-total">2 </span>
+                Items - $
+                <span class="item-price"> 10.50</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+
+
+      <section class="hero-cont">
+        <div class="hero-card">
+          <div class="hero-title">
+            <p>welcome to</p>
+            <h1>Grandma's</h1>
+          </div>
+          <div class="explore-link-cont">
+            <a href="#store" class="explore-link">EXPLORE</a>
+          </div>
+        </div>
+
+        <div class="cart-contanier">  
+          <div id="cart-items" class="cart-items">
+            <!-- <div class="cart-item">
+              <img class="cart-item-img" src="https://js-beginners.github.io/grocery-cart-project/img/sweets-1.jpeg" alt="" srcset="">
+              <div class="cart-item-info">
+                <h4 class="cart-item-name">item name</h4>
+                <p class="cart-item-price">$10</p>
+            </div>
+            <span class="remove-item-btn">
+              <i class="fas fa-trash"></i>
+            </span>
+          </div> -->
+          
+        
+         </div>
+         <div class="cart-total">
+            <h3>Total : $<span class="cart-total-price"></span></h3>
+          </div>
+          <div class="cart-fotter"> 
+            <button class="clear-cart-btn">Clear Cart</button>
+            <button class="checkout-btn">Checkout</button>
+          </div>
+        </div>
+      </section>
+
+
+
+    </header>
+    <section class="about-section">
+      <div class="about-text-cont">
+        <div class="about-title">
+          <p>About</p>
+          <h1>Us</h1>
+        </div>
+        <p class="about-text">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
+          minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+          aliquip ex ea commodo consequat.
+        </p>
+        <div class="explore-link-cont">
+          <a href="#" class="explore-link">EXPLORE</a>
+        </div>
+      </div>
+      <div class="about-img-cont">
+        <div class="about-img-overlay">
+            <img
+          class="about-img"
+          src="https://js-beginners.github.io/grocery-cart-project/img/sweets-1.jpeg"
+          alt="about img"
+        />
+        </div>
+      </div>
+
+      
+    </section>
+    <section id="store" class="store-section">
+        <div class="store-title-cont">
+            <p class="store-subtitle">Our</p>
+            <h1 class="store-title">Store</h1>
+        </div>
+        <div class="store-catagory">
+            <div>
+                <button id="all-items" class="catagory-btn" >ALL</button>
+            </div>
+            <div>
+                <button id ="cakes-btn" class="catagory-btn">CAKES</button>
+            </div>
+            <div>
+                <button id="cupcakes-btn" class="catagory-btn">CUPCAKES</button>
+            </div>
+            <div>
+                <button id="sweet-btn" class="catagory-btn">SWEETS</button>
+            </div>
+            <div>
+                <button id="doughnuts-btn" class="catagory-btn">DOUGHNUTS</button>
+            </div>
+        </div>
+       
+        <div class="store-search">
+             <button aria-label="Search" class="store-search-btn" >
+                <i class="fas fa-search"></i>
+            </button>
+            <input id="search-input" type="text" class="store-search-input" placeholder="Items...">
+            
+
+        </div>
+         <div id="items-contanier" class="store-items-contanier">
+            <!-- <div class="store-card">
+                <div class="img-contanier">
+                    <img class="item-img" src="https://js-beginners.github.io/filter-project/img/cake-1.jpeg" alt="cake">
+                  <span class="add-cart-span">
+                    <i class="fas fa-shopping-cart cart-icon"></i>
+                  </span>
+                  </div>
+                <div class="store-card-footer">
+                    <h3 class="store-card-title">Chocolate Cake</h3>
+                    <div class="store-item-price-contanier">
+                        <p>$</p><p class="item-price">15</p>
+                    </div>
+                </div>
+
+        </div> -->
+
+    </section>
+
+    <script src="index.js" d></script>
+  </body>
+</html>
+
