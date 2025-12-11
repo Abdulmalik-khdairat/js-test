@@ -281,6 +281,9 @@ body {
   display: flex;
   justify-content: center;
   flex-direction: column;
+      align-items: center;
+      
+
   padding: 3rem 0;
   gap: 1rem;
   margin: auto;
@@ -307,7 +310,6 @@ body {
 }
 .about-text {
   color: #6c757d;
-  width: 75%;
   margin: 1.5rem 0;
 }
 
@@ -322,7 +324,7 @@ body {
 
 .about-img-cont {
   padding-left: 0.9375rem;
-  margin: 3rem 2.1875rem;
+  margin: 3rem 3.1875rem;
   max-width: 28.125rem;
   box-sizing: content-box;
 }
@@ -381,8 +383,9 @@ body {
 
 .store-catagory {
   display: flex;
-  justify-content: space-around;
-  gap: 1rem;
+  width: fit-content;
+  justify-content: center;
+  gap: 2rem;
   flex-wrap: wrap;
   padding: 0 0.5rem;
   margin: 0.5rem auto;
@@ -516,9 +519,12 @@ body {
   .about-section {
     flex-direction: row;
     padding: 3rem 0;
+        align-items: center;
+
   }
   .about-text-cont {
     padding: 0 1.875rem;
+    align-self: flex-start;
     width: 35%;
   }
   .about-img-cont {
@@ -568,7 +574,6 @@ body {
     max-width : 71.25rem;
     height: 31.25rem;
     box-sizing: content-box;
-    align-items: center;
   }
   .about-img {
     width: 33.75rem;
