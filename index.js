@@ -32,7 +32,7 @@ const renderItems = (items) => {
 
   items.forEach((item) => {
     const itemCard = document.createElement("div");
-    itemCard.classList.add("store-card");
+    itemCard.classList.add("item-card");
 
     const imgContainer = document.createElement("div");
     imgContainer.classList.add("img-contanier");
@@ -51,7 +51,7 @@ const renderItems = (items) => {
     imgContainer.appendChild(addToCartBtn);
 
     const cardFooter = document.createElement("div");
-    cardFooter.classList.add("store-card-footer");
+    cardFooter.classList.add("item-card-footer");
 
     const itemName = document.createElement("h3");
     itemName.classList.add("store-item-title");
